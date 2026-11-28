@@ -86,7 +86,7 @@ const loadSettingsIntoDOM = function (_settings) {
 };
 
 /**
- * Saves the settings to local storage using browser.storage.local.set().
+ * Reads the settings from the UI into the settings object.
  * Can handle the following HTML elements:
  *  - select
  *  - input with type text
@@ -179,6 +179,17 @@ const loadButtonHandler = async function () {
 };
 
 const saveButtonHandler = async function () {
+    await applySettings();
+    saveSettingsToStorage(settings);
+};
+
+const exportBackupButtonHandler = async function () {
+    await applySettings();
+    saveSettingsToStorage(settings);
+};
+
+const importBackupButtonHandler = async function () {
+    settings = await loadSettingsFromStorage();
     await applySettings();
     saveSettingsToStorage(settings);
 };

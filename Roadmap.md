@@ -19,6 +19,7 @@
 - refactor old styles and such that have Tampermonkey artifacts (like the `tm` prefix I use in my TM scripts)
 - think about duplicates / terms that are substrings of other terms [see this bug](#bug1)
 - key order in loaded settings is different from key order in the code
+- use browser CSS Custom Highlight API instead of current highlighting approach: https://developer.mozilla.org/en-US/docs/Web/API/CSS_Custom_Highlight_API
 
 # Feature ideas
 

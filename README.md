@@ -30,6 +30,10 @@ Required by [`browser.scripting.executeScript`](https://developer.mozilla.org/en
 
 Since this add-on explicitly is meant to work only on explicit user interaction in the currently active tab, the add-on **does not need** any `host_permissions`. For the same reason the **full** `tabs` permission is also not needed.
 
+## `downloads`
+
+Needed to provide backup functionality by saving the extension's settings to a file using the [`URL.createObjectURL`](https://developer.mozilla.org/en-US/docs/Web/API/URL/createObjectURL_static) API.
+
 # User data
 
 The user specified terms will exclusively be stored locally in the browser storage and will never be transmitted by the add-on to any remote servers.
